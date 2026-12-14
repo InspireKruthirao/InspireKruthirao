@@ -14,7 +14,7 @@
 ### `$ ls -t ~/repos | head -5`
 
 <!-- REPO-LIST:START -->
-- `2026-12-10` [Kruthi_PhD_Updates](https://github.com/InspireKruthirao/Kruthi_PhD_Updates) · Repository containing code, data, and documentation of PhD project
+- `2026-12-14` [Kruthi_PhD_Updates](https://github.com/InspireKruthirao/Kruthi_PhD_Updates) · Repository containing code, data, and documentation of PhD project
 - `2026-10-30` [vibe-workshops-dogs](https://github.com/InspireKruthirao/vibe-workshops-dogs) · Structure and first look at the dog gut MAG dataset from the vibe-workshops intro se…
 - `2026-10-27` [dossier](https://github.com/InspireKruthirao/dossier) `fork` · A self-hosted job search app that writes tailored resumes and cover letters from you…
 - `2026-09-28` [GMSC-mapper](https://github.com/InspireKruthirao/GMSC-mapper) `fork`
@@ -24,7 +24,7 @@
 ### `$ git log --author=kruthi --all --oneline -6`
 
 <!--START_SECTION:activity-->
-- `2026-12-08` ⬆️ pushed to [InspireKruthirao/Kruthi_PhD_Updates](https://github.com/InspireKruthirao/Kruthi_PhD_Updates)
+- `2026-12-14` ⬆️ pushed to [InspireKruthirao/Kruthi_PhD_Updates](https://github.com/InspireKruthirao/Kruthi_PhD_Updates)
 <!--END_SECTION:activity-->
 
 <sub>↳ both lists synced every 6 hours from my public GitHub activity</sub>
