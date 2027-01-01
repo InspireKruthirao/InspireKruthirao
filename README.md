@@ -33,7 +33,7 @@
 
 <img src="./assets/stats.svg" width="100%" alt="GitHub stats and top languages" />
 
-### `$ snake --eat ~/contributions --year 2026`
+### `$ snake --eat ~/contributions --year 2027`
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/InspireKruthirao/InspireKruthirao/output/github-snake.svg" />
